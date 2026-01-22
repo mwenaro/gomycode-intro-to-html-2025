@@ -1,0 +1,231 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Introduction to html</title>
+  </head>
+  <body>
+    <!-- header -->
+    <header>
+      <div>
+        <!-- main heading -->
+        <h1>Welcome to HTML</h1>
+        <!-- tagline -->
+        <p>Your journey to web development starts here.</p>
+
+        <!-- cta btn -->
+        <button>Get Started</button>
+      </div>
+
+      <!-- main nav -->
+      <nav>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/about.html">About</a></li>
+          <li>
+            <a href="/contact.html">Contact</a>
+          </li>
+          <li>
+            <a href="/gallery.html">Gallery</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- main -->
+    <main>
+      <!-- hero section -->
+      <section>
+        <img src="./media/images/hero-section-img.webp" alt="" />
+        <h2>Getting Started with HTML</h2>
+        <p>
+          HTML (HyperText Markup Language) is the standard language for creating
+          web pages. It provides the structure of a webpage, allowing you to
+          organize content such as text, images, links, and multimedia.
+        </p>
+        <p>
+          In this section, you'll learn the basics of HTML, including how to
+          create headings, paragraphs, lists, links, and more.
+        </p>
+      </section>
+
+      <!-- services section -->
+      <section>
+        <h2>Key Features of HTML</h2>
+
+        <!-- ul -->
+        <div>
+          <h3>Advantages</h3>
+          <ul>
+            <li>Easy to learn and use</li>
+            <li>Supports multimedia elements</li>
+            <li>Integrates with CSS and JavaScript</li>
+            <li>Widely supported across all web browsers</li>
+          </ul>
+        </div>
+
+        <!-- ol -->
+        <div>
+          <h3>Use Cases</h3>
+          <ol>
+            <li>Structure your content with semantic elements</li>
+            <li>Add images and multimedia for better engagement</li>
+            <li>Create links to connect different pages</li>
+            <li>Use forms to collect user input</li>
+          </ol>
+        </div>
+
+        <!-- dd -->
+        <div>
+          <h3>HTML Elements</h3>
+          <dl>
+            <dt>&lt;h1&gt; to &lt;h6&gt;</dt>
+            <dd>Define headings of different levels</dd>
+
+            <dt>&lt;p&gt;</dt>
+            <dd>Defines a paragraph</dd>
+
+            <dt>&lt;a&gt;</dt>
+            <dd>Creates hyperlinks to other pages or resources</dd>
+
+            <dt>&lt;img&gt;</dt>
+            <dd>Embeds images into the webpage</dd>
+          </dl>
+        </div>
+      </section>
+
+      <!--  testimonial section -->
+      <section>
+        <h2>What Our Users Say</h2>
+        <div>
+          <div>
+            <h3>Jane Doe</h3>
+            <p>
+              nd typesetting industry. Lorem Ipsum has been the industry's
+              standard dummy text ever since the 1500s, when an unknown printer
+              took a galley of type and scrambled it to make a type specimen
+              book
+            </p>
+          </div>
+          <div>
+            <h3>John Doe</h3>
+            <p>
+              nd typesetting industry. Lorem Ipsum has been the industry's
+              standard dummy text ever since the 1500s, when an unknown printer
+              took a galley of type and scrambled it to make a type specimen
+              book
+            </p>
+          </div>
+          <div>
+            <h3>Will Smith</h3>
+            <p>
+              nd typesetting industry. Lorem Ipsum has been the industry's
+              standard dummy text ever since the 1500s, when an unknown printer
+              took a galley of type and scrambled it to make a type specimen
+              book
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- contact section -->
+      <section>
+        <h2>Get in Touch</h2>
+
+        <!-- contact form -->
+        <form>
+          <!-- name -->
+          <div>
+            <label for="name">Name : </label>
+            <input type="text" placeholder="Enter name" id="name" name="name" required />
+            <br /><br />
+          </div>
+
+          <!-- email -->
+          <div>
+            <label for="email">Email : </label>
+            <input type="text" placeholder="Enter your email" id="email" name="email" required />
+            <br /><br />
+          </div>
+
+          <!-- role -->
+          <div>
+            <label for="role">Role : </label> <br />
+            <select name="role" id="role">
+              <option value="dev">Developer</option>
+              <option value="designer">Designer</option>
+              <option value="pm">Project Manager</option>
+            </select>
+            <br /><br />
+          </div>
+
+          <!-- age -->
+          <div>
+            <label for="age">Age : </label>
+            <input type="number" placeholder="Enter age" id="age" name="age" required />
+            <br /><br />
+          </div>
+
+          <!-- gen-->
+          <div>
+            <label>Gender : </label>
+            Male :
+            <input type="radio"  id="gen" name="gen" value="male" required />
+            Female:
+            <input type="radio"  id="gen" name="gen" 
+            checked
+            value="female" required />
+            <br /><br />
+          </div>
+
+          <!-- hobbies-->
+          <div>
+            <label>Hobbies: </label>
+            Swimming:
+            <input
+              type="checkbox"
+              id="hobbies"
+              name="hobbies"
+              value="swimming"
+              required
+            />
+            Reading:
+            <input
+              type="checkbox"
+              id="hobbies"
+              name="hobbies"
+              value="reading"
+              required
+            />
+
+            Programming:
+            <input
+              type="checkbox"
+              id="hobbies"
+              name="hobbies"
+              value="programming"
+              required
+            />
+
+            <br /><br />
+          </div>
+
+          <!-- message -->
+          <div>
+            <label for="message">Message</label> <br /> 
+            <textarea name="message"  id="message" rows="5" cols="50">
+            </textarea>
+            <br /><br />
+
+          <!-- submit button -->
+          <div><button>Submit</button>
+          <br /><br /></div>
+        </form>
+      </section>
+    </main>
+    <!-- footer -->
+    <footer></footer>
+  </body>
+</html>
